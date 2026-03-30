@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a0237de481835c47b0fc476939597be, type: 3}
+  m_Name: Fertilizer
+  m_EditorClassIdentifier: Assembly-CSharp::ShopItemData
+  itemKey: Fertilizer
+  displayName: Fertilizer
+  cost: 50
+  placePrefab: {fileID: 764700351965747281, guid: 99177e850c9dd0b44b802bc60f051921, type: 3}
+  ghostPrefab: {fileID: 764700351965747281, guid: 291d9bedd16d2144ebf46934b4dcd76d, type: 3}
+  isGrenade: 0

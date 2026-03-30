@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - CinemachineTarget
+  - WorldObjects
+  - RespawnPoint
+  - Ground
+  - WeaponPickup
+  - Enemy
+  - Bullet
+  - Grenade
+  - Sheep
+  - Turret
+  - Wall
+  - Door
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Player
+  - Water
+  - UI
+  - Bullet
+  - Pickups
+  - Ghost
+  - Wall
+  - Train
+  - Roof
+  - SpawnZone
+  - Sheep
+  - Ground
+  - Turret
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - LocalPlayerOnly
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Turret
+    uniqueID: 307815287
+    locked: 0
+  m_RenderingLayers:
+  - Default

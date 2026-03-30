@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a0237de481835c47b0fc476939597be, type: 3}
+  m_Name: SheepSnack
+  m_EditorClassIdentifier: Assembly-CSharp::ShopItemData
+  itemKey: SheepSnack
+  displayName: SheepSnack
+  cost: 50
+  placePrefab: {fileID: 4782515245034121928, guid: 14959db973caa7242aab558795dfb0c9, type: 3}
+  ghostPrefab: {fileID: 4782515245034121928, guid: 14959db973caa7242aab558795dfb0c9, type: 3}
+  isGrenade: 0

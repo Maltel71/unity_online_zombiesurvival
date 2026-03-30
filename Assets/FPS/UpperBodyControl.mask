@@ -1,0 +1,263 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!319 &31900000
+AvatarMask:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UpperBodyControl
+  m_Mask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+  m_Elements:
+  - m_Path: 
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/Bone
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/Bone/body
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/Bone/body/arm_l
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/arm_l/Arm_M_l
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/arm_l/Elbow_M_l
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/arm_l/underarm_l
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/arm_l/underarm_l/ArmUnder_M_l
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/arm_l/underarm_l/HandJoint_M_l
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/arm_l/underarm_l/underarm_l_end
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/arm_l.001
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/arm_l.001/arm_l.001_end
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/arm_r
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/arm_r/Arm_M_r
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/arm_r/Elbow_M_r
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/arm_r/underarm_r
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/arm_r/underarm_r/ArmUnder_M_r
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/arm_r/underarm_r/HandJoint_M_r
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/arm_r/underarm_r/underarm_r_end
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/arm_r.001
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/arm_r.001/arm_r.001_end
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Eye_M
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Head_M
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Keybone_M_l
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Keybone_M_r
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Shoulder_M_l
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Shoulder_M_r
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/AK5c_Lowpoly_FoldedStock
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/AK5c_Lowpoly_FoldedStock/Cube.006
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_l
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_l/hand_l
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_l/hand_l/finger1_l
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_l/hand_l/finger1_l/finger1tip_l
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_l/hand_l/finger1_l/finger1tip_l/finger1tip_l_end
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_l/hand_l/finger1_l/finger1tip_l/FingerTip_M_l
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_l/hand_l/finger1_l/Finger_M_l
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_l/hand_l/finger1_l/FingerJoint2_M_l
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_l/hand_l/finger2_l
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_l/hand_l/finger2_l/Finger2_M_l
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_l/hand_l/finger2_l/Finger2Joint2_M_l
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_l/hand_l/finger2_l/finger2tip_l
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_l/hand_l/finger2_l/finger2tip_l/finger2tip_l_end
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_l/hand_l/finger2_l/finger2tip_l/Finger2Tip_M_l
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_l/hand_l/Finger2Joint_M_l
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_l/hand_l/FingerJoint_M_l
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_l/hand_l/Hand_M_l
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_l/hand_l/thumb_l
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_l/hand_l/thumb_l/thumb2_l
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_l/hand_l/thumb_l/thumb2_l/thumb2_l_end
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_l/hand_l/thumb_l/thumb2_l/Thumb2_M_l
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_l/hand_l/thumb_l/Thumb_M_l
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_l/hand_l/thumb_l/ThumbJoint2_M_l
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_l/hand_l/ThumbJoint_M_l
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_r
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_r/hand_r
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_r/hand_r/finger1_r
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_r/hand_r/finger1_r/finger1tip_r
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_r/hand_r/finger1_r/finger1tip_r/finger1tip_r_end
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_r/hand_r/finger1_r/finger1tip_r/FingerTip_M_r
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_r/hand_r/finger1_r/Finger_M_r
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_r/hand_r/finger1_r/FingerJoint2_M_r
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_r/hand_r/finger2_r
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_r/hand_r/finger2_r/Finger2_M_r
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_r/hand_r/finger2_r/Finger2Joint2_M_r
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_r/hand_r/finger2_r/finger2tip_r
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_r/hand_r/finger2_r/finger2tip_r/Finger2Tip_M_r
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_r/hand_r/finger2_r/finger2tip_r/finger2tip_r_end
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_r/hand_r/Finger2Joint_M_r
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_r/hand_r/FingerJoint_M_r
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_r/hand_r/Hand_M_r
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_r/hand_r/thumb_r
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_r/hand_r/thumb_r/thumb2_r
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_r/hand_r/thumb_r/thumb2_r/Thumb2_M_r
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_r/hand_r/thumb_r/thumb2_r/thumb2_r_end
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_r/hand_r/thumb_r/Thumb_M_r
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_r/hand_r/thumb_r/ThumbJoint2_M_r
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/body/Weapon_Bone/armpivot_r/hand_r/ThumbJoint_M_r
+    m_Weight: 1
+  - m_Path: PlayerRob_Armature/Bone/Body_M
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/Bone/Cube.082
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/Bone/Hip_M_l
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/Bone/Hip_M_r
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/Bone/leg_l
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/Bone/leg_l/calf_l
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/Bone/leg_l/calf_l/calf_l_end
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/Bone/leg_l/calf_l/FootJoint_M_l
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/Bone/leg_l/calf_l/LegUnder_M_l
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/Bone/leg_l/calf_l/LegUnderHydralic_M_l
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/Bone/leg_l/EquipmentPouch_M_l
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/Bone/leg_l/Knee_M_l
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/Bone/leg_l/Leg_M_l
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/Bone/leg_r
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/Bone/leg_r/calf_r
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/Bone/leg_r/calf_r/calf_r_end
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/Bone/leg_r/calf_r/FootJoint_M_r
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/Bone/leg_r/calf_r/LegUnder_M_r
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/Bone/leg_r/calf_r/LegUnderHydralic_M_r
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/Bone/leg_r/EquipmentPouch_M_r
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/Bone/leg_r/Knee_M_r
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/Bone/leg_r/Leg_M_r
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/Bone/Spine_M
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/Bone.001
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/Bone.001/Bone.001_end
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/calf_l.001
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/calf_l.001/foot_l
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/calf_l.001/foot_l/FootPart1_M_l
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/calf_l.001/foot_l/FootPart2_M_l
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/calf_l.001/foot_l/toes_l
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/calf_l.001/foot_l/toes_l/ToeBig_M_l
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/calf_l.001/foot_l/toes_l/ToePinky_M_l
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/calf_l.001/foot_l/toes_l/toes_l_end
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/calf_r.001
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/calf_r.001/foot_r
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/calf_r.001/foot_r/FootPart1_M_r
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/calf_r.001/foot_r/FootPart2_M_r
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/calf_r.001/foot_r/toes_r
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/calf_r.001/foot_r/toes_r/ToeBig_M_r
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/calf_r.001/foot_r/toes_r/ToePinky_M_r
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/calf_r.001/foot_r/toes_r/toes_r_end
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/Extra_Weapon_Bone
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/Extra_Weapon_Bone/Extra_Weapon_Bone_end
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/leg_l.001
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/leg_l.001/leg_l.001_end
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/Mag_Bone
+    m_Weight: 0
+  - m_Path: PlayerRob_Armature/Mag_Bone/Mag_Bone_end
+    m_Weight: 0

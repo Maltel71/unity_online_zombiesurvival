@@ -1,0 +1,253 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!319 &31900000
+AvatarMask:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UpperBodyControl_OLD
+  m_Mask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+  m_Elements:
+  - m_Path: 
+    m_Weight: 1
+  - m_Path: Armature
+    m_Weight: 0
+  - m_Path: Armature/Bone
+    m_Weight: 0
+  - m_Path: Armature/Bone/body
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/arm_l
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/arm_l/Cube.034
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/arm_l/Cube.055
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/arm_l/underarm_l
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/arm_l/underarm_l/Cube.051
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/arm_l/underarm_l/Cube.057
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/arm_l/underarm_l/underarm_l_end
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/arm_l.001
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/arm_l.001/arm_l.001_end
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/arm_r
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/arm_r/Cube.008
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/arm_r/Cube.030
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/arm_r/underarm_r
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/arm_r/underarm_r/Cube.009
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/arm_r/underarm_r/Cube.039
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/arm_r/underarm_r/underarm_r_end
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/arm_r.001
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/arm_r.001/arm_r.001_end
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/AK5c_LowpolyREFERENS
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_l
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_l/hand_l
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_l/hand_l/Cube.052
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_l/hand_l/Cube.058
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_l/hand_l/Cube.060
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_l/hand_l/Cube.062
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_l/hand_l/finger1_l
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_l/hand_l/finger1_l/Cube.056
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_l/hand_l/finger1_l/Cube.059
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_l/hand_l/finger1_l/finger1tip_l
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_l/hand_l/finger1_l/finger1tip_l/Cube.080
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_l/hand_l/finger1_l/finger1tip_l/finger1tip_l_end
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_l/hand_l/finger2_l
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_l/hand_l/finger2_l/Cube.061
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_l/hand_l/finger2_l/Cube.064
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_l/hand_l/finger2_l/finger2tip_l
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_l/hand_l/finger2_l/finger2tip_l/Cube.081
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_l/hand_l/finger2_l/finger2tip_l/finger2tip_l_end
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_l/hand_l/thumb_l
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_l/hand_l/thumb_l/Cube.054
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_l/hand_l/thumb_l/Cube.066
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_l/hand_l/thumb_l/thumb2_l
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_l/hand_l/thumb_l/thumb2_l/Cube.065
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_l/hand_l/thumb_l/thumb2_l/thumb2_l_end
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_r
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_r/hand_r
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_r/hand_r/Cube.024
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_r/hand_r/Cube.044
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_r/hand_r/Cube.049
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_r/hand_r/Cube.053
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_r/hand_r/finger1_r
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_r/hand_r/finger1_r/Cube.026
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_r/hand_r/finger1_r/Cube.048
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_r/hand_r/finger1_r/finger1tip_r
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_r/hand_r/finger1_r/finger1tip_r/Cube.036
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_r/hand_r/finger1_r/finger1tip_r/finger1tip_r_end
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_r/hand_r/finger2_r
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_r/hand_r/finger2_r/Cube.050
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_r/hand_r/finger2_r/Cube.063
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_r/hand_r/finger2_r/finger2tip_r
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_r/hand_r/finger2_r/finger2tip_r/Cube.047
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_r/hand_r/finger2_r/finger2tip_r/finger2tip_r_end
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_r/hand_r/thumb_r
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_r/hand_r/thumb_r/Cube.025
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_r/hand_r/thumb_r/Cube.079
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_r/hand_r/thumb_r/thumb2_r
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_r/hand_r/thumb_r/thumb2_r/Cube.078
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Bone.001/armpivot_r/hand_r/thumb_r/thumb2_r/thumb2_r_end
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Cube.006
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Cube.029
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Cube.042
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Cylinder.007
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Cylinder.009
+    m_Weight: 1
+  - m_Path: Armature/Bone/body/Cylinder.010
+    m_Weight: 1
+  - m_Path: Armature/Bone/Cube.031
+    m_Weight: 1
+  - m_Path: Armature/Bone/Cube.043
+    m_Weight: 1
+  - m_Path: Armature/Bone/Cube.068
+    m_Weight: 1
+  - m_Path: Armature/Bone/Cube.082
+    m_Weight: 1
+  - m_Path: Armature/Bone/Cylinder.008
+    m_Weight: 1
+  - m_Path: Armature/Bone/leg_l
+    m_Weight: 0
+  - m_Path: Armature/Bone/leg_l/calf_l
+    m_Weight: 0
+  - m_Path: Armature/Bone/leg_l/calf_l/calf_l_end
+    m_Weight: 0
+  - m_Path: Armature/Bone/leg_l/calf_l/Cube.071
+    m_Weight: 0
+  - m_Path: Armature/Bone/leg_l/calf_l/Cube.072
+    m_Weight: 0
+  - m_Path: Armature/Bone/leg_l/calf_l/Cube.077
+    m_Weight: 0
+  - m_Path: Armature/Bone/leg_l/Cube.069
+    m_Weight: 0
+  - m_Path: Armature/Bone/leg_l/Cube.070
+    m_Weight: 0
+  - m_Path: Armature/Bone/leg_l/Cube.076
+    m_Weight: 0
+  - m_Path: Armature/Bone/leg_r
+    m_Weight: 0
+  - m_Path: Armature/Bone/leg_r/calf_r
+    m_Weight: 0
+  - m_Path: Armature/Bone/leg_r/calf_r/calf_r_end
+    m_Weight: 0
+  - m_Path: Armature/Bone/leg_r/calf_r/Cube.035
+    m_Weight: 0
+  - m_Path: Armature/Bone/leg_r/calf_r/Cube.037
+    m_Weight: 0
+  - m_Path: Armature/Bone/leg_r/calf_r/Cube.041
+    m_Weight: 0
+  - m_Path: Armature/Bone/leg_r/Cube.032
+    m_Weight: 0
+  - m_Path: Armature/Bone/leg_r/Cube.033
+    m_Weight: 0
+  - m_Path: Armature/Bone/leg_r/Cube.040
+    m_Weight: 0
+  - m_Path: Armature/calf_l.001
+    m_Weight: 0
+  - m_Path: Armature/calf_l.001/foot_l
+    m_Weight: 0
+  - m_Path: Armature/calf_l.001/foot_l/Cube.073
+    m_Weight: 0
+  - m_Path: Armature/calf_l.001/foot_l/Cube.074
+    m_Weight: 0
+  - m_Path: Armature/calf_l.001/foot_l/toes_l
+    m_Weight: 0
+  - m_Path: Armature/calf_l.001/foot_l/toes_l/Cube.067
+    m_Weight: 0
+  - m_Path: Armature/calf_l.001/foot_l/toes_l/Cube.075
+    m_Weight: 0
+  - m_Path: Armature/calf_l.001/foot_l/toes_l/toes_l_end
+    m_Weight: 0
+  - m_Path: Armature/calf_r.001
+    m_Weight: 0
+  - m_Path: Armature/calf_r.001/foot_r
+    m_Weight: 0
+  - m_Path: Armature/calf_r.001/foot_r/Cube.027
+    m_Weight: 0
+  - m_Path: Armature/calf_r.001/foot_r/Cube.038
+    m_Weight: 0
+  - m_Path: Armature/calf_r.001/foot_r/toes_r
+    m_Weight: 0
+  - m_Path: Armature/calf_r.001/foot_r/toes_r/Cube.045
+    m_Weight: 0
+  - m_Path: Armature/calf_r.001/foot_r/toes_r/Cube.046
+    m_Weight: 0
+  - m_Path: Armature/calf_r.001/foot_r/toes_r/toes_r_end
+    m_Weight: 0
+  - m_Path: Armature/leg_l.001
+    m_Weight: 0
+  - m_Path: Armature/leg_l.001/leg_l.001_end
+    m_Weight: 0
+  - m_Path: Armature/leg_r.001
+    m_Weight: 0
+  - m_Path: Armature/leg_r.001/leg_r.001_end
+    m_Weight: 0
