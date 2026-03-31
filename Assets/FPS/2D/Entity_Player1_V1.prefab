@@ -11757,7 +11757,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -557.31, y: 486.36}
+  m_AnchoredPosition: {x: -557.31006, y: 486.36}
   m_SizeDelta: {x: -1092.31, y: -967.14}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &7046388742528982197
@@ -11877,7 +11877,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 3
-  m_Sprite: {fileID: -974596146243589746, guid: c05ccf9e513373343b1f196743ff6ce4, type: 3}
+  m_Sprite: {fileID: 2664731367131123362, guid: eb01aa9758a01dc48a14c299eb82ae36, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -19646,7 +19646,7 @@ Transform:
   m_GameObject: {fileID: 8861884718497934762}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.02, y: -0.162, z: 0}
+  m_LocalPosition: {x: 0.086, y: 0.135, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 10}
   m_ConstrainProportionsScale: 0
   m_Children: []
